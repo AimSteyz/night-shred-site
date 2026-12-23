@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki de NIGHT SHRED</title>
+<meta name="description" content="Commandes, outils, robots, jeu à deux et trouvailles : le manuel de NIGHT SHRED.">
+<meta property="og:title" content="Wiki de NIGHT SHRED">
+<meta property="og:description" content="Commandes, outils, robots, jeu à deux et trouvailles : le manuel de NIGHT SHRED.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aimsteyz.github.io/night-shred-site/wiki.html">
+<meta property="og:image" content="https://aimsteyz.github.io/night-shred-site/images/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a1113">
+<link rel="icon" href="images/icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <a class="logo" href="index.html"><img src="images/logo.svg" alt="NIGHT SHRED, accueil" width="1930" height="754"></a>
+  <a href="index.html#jeu">Le jeu</a>
+  <a href="wiki.html" aria-current="page">Wiki</a>
+  <a href="nouveautes.html">Nouveautés</a>
+  <span class="gauge" aria-hidden="true">Papier restant <b>4 200 kg</b></span>
+  <a class="button" href="index.html#telecharger">Télécharger</a>
+</header>
+<main id="contenu">
+<div class="band">
+  <h1 style="font-size:clamp(36px,5vw,56px)">Wiki</h1>
+  <p class="intro">Le manuel du technicien de nuit. Il se complète à chaque version ; les valeurs sont celles de la 0.6.4.</p>
+  <div class="wiki">
+    <nav aria-label="Sommaire du wiki">
+      <a href="#debut">Premiers pas</a>
+      <a href="#commandes">Commandes</a>
+      <a href="#outils">Outils</a>
+      <a href="#broyeur">Broyeur et vente</a>
+      <a href="#robots">Robots</a>
+      <a href="#technicien">Chance et négociation</a>
+      <a href="#immeuble">L'immeuble</a>
+      <a href="#a-deux">Jouer à deux</a>
+      <a href="#trouvailles">Trouvailles</a>
+      <a href="#evenements">Événements</a>
+      <a href="#aide">Sauvegarde et réglages</a>
+    </nav>
+    <div>
+<section id="debut">
+<h2>Premiers pas</h2>
+<p>Vous commencez au poste de maintenance, au niveau 3. L'atrium est derrière la porte. Le but : faire disparaître les 4 200 kg de papier qui séparent le niveau 3 du niveau 2.</p>
+<ol><li>Descendez sur le papier et maintenez le clic gauche.</li><li>Mains pleines, allez au broyeur, dans l'angle nord-ouest du niveau 3. Appuyez sur <kbd>E</kbd>.</li><li>Prenez les sacs de confettis dans le bac grillagé et jetez-les dans la trappe du mur ouest.</li><li>Dépensez vos crédits à la borne, juste à côté.</li></ol><button class="shot" type="button"><img src="images/vente-960.webp" width="1920" height="1080" loading="lazy" alt="La trappe de vente, le broyeur, le bac à sacs et la borne"></button>
+</section>
+
+<section id="commandes">
+<h2>Commandes</h2>
+<div class="scroll"><table><thead><tr><th>Touche</th><th>Action</th></tr></thead><tbody><tr><td><kbd>ZQSD / WASD</kbd></td><td>Se déplacer</td></tr>
+<tr><td><kbd>Souris</kbd></td><td>Regarder</td></tr>
+<tr><td><kbd>Maj</kbd></td><td>Courir</td></tr>
+<tr><td><kbd>Clic gauche</kbd></td><td>Ramasser le papier (maintenir), quel que soit l'outil</td></tr>
+<tr><td><kbd>E</kbd></td><td>Interagir ; maintenir pour débloquer le broyeur</td></tr>
+<tr><td><kbd>F</kbd></td><td>Lampe torche</td></tr>
+<tr><td><kbd>Tab</kbd></td><td>Trouvailles</td></tr>
+<tr><td><kbd>Échap</kbd></td><td>Pause, ou fermer un écran</td></tr>
+<tr><td><kbd>F11</kbd></td><td>Plein écran ou fenêtre</td></tr></tbody></table></div>
+</section>
+
+<section id="outils">
+<h2>Outils</h2>
+<p>Tout est en vente dès le début, dans l'ordre que vous voulez. Chaque outil a quatre niveaux de stockage et quatre de vitesse. Un outil neuf fait toujours mieux que le précédent poussé à fond.</p><div class="scroll"><table><thead><tr><th>Outil</th><th>Prix</th><th>Stockage, du départ au maximum</th><th>Vitesse, du départ au maximum</th></tr></thead><tbody><tr><td>Mains</td><td>Gratuit</td><td>5 à 10 kg</td><td>2,5 à 4 kg/s</td></tr>
+<tr><td>Bac</td><td>40 crédits</td><td>12 à 20 kg</td><td>4,2 à 5,4 kg/s</td></tr>
+<tr><td>Pelle</td><td>80 crédits</td><td>22 à 34 kg</td><td>5,5 à 7,6 kg/s</td></tr>
+<tr><td>Diable</td><td>150 crédits</td><td>36 à 62 kg</td><td>8 à 10,8 kg/s</td></tr>
+<tr><td>Aspirateur</td><td>500 crédits</td><td>70 à 125 kg</td><td>11 à 30 kg/s</td></tr></tbody></table></div><ul><li>La <strong>pelle</strong> prend un gros paquet à chaque coup au lieu de ramasser en continu.</li><li>La <strong>presse</strong> (180 crédits) augmente la charge du diable et de l'aspirateur, de 20 à 60 %.</li><li>Pour changer d'outil : bouton « Sélectionner » de la borne. Votre charge doit tenir dans l'outil choisi.</li></ul><button class="shot" type="button"><img src="images/borne-960.webp" width="1920" height="1080" loading="lazy" alt="La page Outils de la borne"></button>
+</section>
+
+<section id="broyeur">
+<h2>Broyeur et vente</h2>
+<p>Un kilo de papier broyé donne un kilo de confettis, donc un crédit. On ne porte pas de papier et de sacs à la fois.</p><div class="scroll"><table><thead><tr><th>Installation</th><th>Départ</th><th>Maximum</th></tr></thead><tbody><tr><td>Cuve</td><td>20 kg</td><td>200 kg</td></tr>
+<tr><td>Débit</td><td>0,6 kg/s</td><td>6,5 kg/s</td></tr>
+<tr><td>Bourrage</td><td>tous les 250 kg environ</td><td>tous les 1 600 kg environ</td></tr>
+<tr><td>Taille des sacs</td><td>20 kg</td><td>100 kg</td></tr>
+<tr><td>Sacs portés</td><td>1</td><td>5</td></tr></tbody></table></div><ul><li>Le premier bourrage arrive vers 150 kg. La machine sonne : maintenez <kbd>E</kbd> devant elle pour la relancer.</li><li>Le <strong>rail de vente</strong> (900 crédits) vend un sac toutes les 8 secondes, tout seul.</li></ul>
+</section>
+
+<section id="robots">
+<h2>Robots</h2>
+<h3>Creuseur, 300 crédits</h3><p>Il parcourt la marée, la broie sur place (0,8 à 3,4 kg/s) et laisse des sacs marqués d'un fanion, à porter à la trappe. À trois sacs, il s'arrête et vous attend. <kbd>E</kbd> l'éteint ou le rallume.</p><button class="shot" type="button"><img src="images/creuseur-pres-960.webp" width="1920" height="1080" loading="lazy" alt="Le creuseur au travail sur la marée"></button><h3>Magasinier, 200 crédits</h3><p>Il porte les sacs du broyeur à la trappe, un par tournée : 40 secondes au départ, 12 au maximum. Moins cher que le rail, mais plus lent.</p>
+</section>
+
+<section id="technicien">
+<h2>Chance et négociation</h2>
+<p>Page « Personnage » de la borne. À deux, ces qualités sont communes.</p><ul><li><strong>Papiers de valeur</strong> : on en trouve en ramassant. Chacun part avec la charge, dore un sac et rapporte 12 crédits de plus.</li><li><strong>Chance</strong> : un papier de valeur tous les 100 kg environ au départ, tous les 28 kg au maximum.</li><li><strong>Négociation</strong> : le kilo se vend jusqu'à 50 % plus cher.</li></ul>
+</section>
+
+<section id="immeuble">
+<h2>L'immeuble</h2>
+<p>Un atrium entouré de coursives. Le niveau 3 est au ras du papier au début ; le niveau 2 se découvre en descendant.</p><div class="scroll"><table><thead><tr><th>Lieu</th><th>Niveau</th><th>À savoir</th></tr></thead><tbody><tr><td>Poste de maintenance</td><td>3</td><td>Le départ. L'ordinateur affiche le relevé de service.</td></tr>
+<tr><td>Broyeur, trappe et borne</td><td>3</td><td>Angle nord-ouest</td></tr>
+<tr><td>Local technique</td><td>3</td><td>Le tableau électrique principal</td></tr>
+<tr><td>Archives</td><td>3</td><td>Fermée. Il faut un badge.</td></tr>
+<tr><td>Bureaux 201 et 202</td><td>2</td><td>Derrière une porte à dégager</td></tr></tbody></table></div><button class="shot" type="button"><img src="images/couloir-960.webp" width="1920" height="1080" loading="lazy" alt="Le couloir des bureaux 201 et 202"></button>
+</section>
+
+<section id="a-deux">
+<h2>Jouer à deux</h2>
+<ol><li>L'hôte choisit « Jouer à deux », puis « Héberger ». Son code s'affiche ; il le retrouve avec <kbd>Échap</kbd>.</li><li>L'autre joueur choisit « Jouer à deux », tape le code et clique sur « Rejoindre ».</li></ol><ul><li>Il faut la même version du jeu des deux côtés. Aucun port à ouvrir.</li><li>La partie à deux est enregistrée chez l'hôte, à part de sa partie solo. Il peut y avancer seul.</li><li>En ligne, <kbd>Échap</kbd> ne met pas la partie en pause.</li><li>Le relais coupe une session au bout de 2 heures environ. L'hôte continue seul et peut rouvrir la partie.</li></ul>
+</section>
+
+<section id="trouvailles">
+<h2>Trouvailles</h2>
+<p>Onze objets, dont neuf pris dans le papier. Ils affleurent quand la marée baisse, ou plus tôt si vous creusez au bon endroit. <kbd>Tab</kbd> pour les relire.</p><details><summary>Voir la liste (révélations)</summary><div class="scroll"><table><thead><tr><th>Objet</th><th>Apparaît vers</th><th>Rapporte</th></tr></thead><tbody><tr><td>Monnaie de la cafétéria</td><td>4 % détruits</td><td>15 crédits</td></tr>
+<tr><td>Note de service</td><td>14 %</td><td></td></tr>
+<tr><td>Badge d'archiviste</td><td>26 %</td><td>Ouvre les Archives</td></tr>
+<tr><td>Caisse à outils</td><td>38 %</td><td>60 crédits</td></tr>
+<tr><td>Photo du personnel</td><td>44 %</td><td></td></tr>
+<tr><td>Dossier : A. Morel</td><td>50 %</td><td></td></tr>
+<tr><td>Enveloppe de prime</td><td>62 %</td><td>100 crédits</td></tr>
+<tr><td>Cassette de répondeur</td><td>74 %</td><td></td></tr>
+<tr><td>Montre arrêtée</td><td>88 %</td><td>40 crédits</td></tr>
+<tr><td>Registre des entrées</td><td>Salle Archives</td><td></td></tr>
+<tr><td>Caisse noire</td><td>Salle Archives</td><td>150 crédits</td></tr></tbody></table></div></details>
+</section>
+
+<section id="evenements">
+<h2>Événements</h2>
+<p>Certaines choses n'arrivent qu'une fois par partie. Mieux vaut les vivre avant de les lire.</p><details><summary>Voir les événements (révélations)</summary><ul><li><strong>Vers 10 %</strong> : le téléphone du poste sonne. Vous pouvez répondre.</li><li><strong>Vers 30 %</strong> : quelque chose passe sous le papier pendant que vous creusez.</li><li><strong>Vers 85 %</strong> : un effondrement rajoute 280 kg à la marée.</li></ul></details>
+</section>
+
+<section id="aide">
+<h2>Sauvegarde et réglages</h2>
+<h3>Où est ma partie ?</h3><p>Dans <code>%APPDATA%\Godot\app_userdata\NIGHT SHRED</code>. Elle s'enregistre toutes les 30 secondes, après chaque achat ou trouvaille, à la pause et en quittant. On repart toujours du poste de maintenance.</p><h3>Un effet me gêne</h3><p>Menu, puis « Accessibilité » : brouillard et secousses de la caméra se coupent. Le balancement de la tête se règle dans le menu. « Rendu rétro » ajoute de gros pixels, à l'ancienne.</p><h3>Le jeu à deux ne marche pas</h3><p>Vérifiez que <code>nodetunnel.dll</code> est dans le même dossier que le jeu, et que vous avez tous les deux la même version.</p>
+</section>
+    </div>
+  </div>
+</div>
+</main>
+<footer>
+  <p>NIGHT SHRED, jeu gratuit en développement.</p>
+  <a href="index.html#telecharger">Télécharger</a>
+  <a href="wiki.html">Wiki</a>
+  <a href="nouveautes.html">Nouveautés</a>
+</footer>
+<dialog aria-label="Capture en grand"><img src="data:," alt=""><button class="button" type="button">Fermer</button></dialog>
+<script src="site.js"></script>
+</body>
+</html>
