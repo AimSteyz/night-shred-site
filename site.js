@@ -1,10 +1,9 @@
-// Compteur du jeu : le papier baisse à mesure que l'on descend dans la page.
-const TOTAL_KG = 4200;
+// Compteur du jeu : la part de papier détruit monte à mesure que l'on descend dans la page.
 const gauge = document.querySelector('.gauge b');
 function showPaper() {
   const travel = document.documentElement.scrollHeight - innerHeight;
-  const left = travel > 0 ? 1 - Math.min(Math.max(scrollY / travel, 0), 1) : 1;
-  gauge.textContent = `${Math.round(TOTAL_KG * left).toLocaleString('fr-FR')} kg`;
+  const shredded = travel > 0 ? Math.min(Math.max(scrollY / travel, 0), 1) : 0;
+  gauge.textContent = `${(shredded * 100).toFixed(1).replace('.', ',')} %`;
 }
 addEventListener('scroll', showPaper, { passive: true });
 addEventListener('resize', showPaper);

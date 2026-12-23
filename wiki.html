@@ -22,13 +22,13 @@
   <a href="index.html#jeu">Le jeu</a>
   <a href="wiki.html" aria-current="page">Wiki</a>
   <a href="nouveautes.html">Nouveautés</a>
-  <span class="gauge" aria-hidden="true">Papier restant <b>4 200 kg</b></span>
+  <span class="gauge" aria-hidden="true">Papier détruit <b>0,0 %</b></span>
   <a class="button" href="index.html#telecharger">Télécharger</a>
 </header>
 <main id="contenu">
 <div class="band">
   <h1 style="font-size:clamp(36px,5vw,56px)">Wiki</h1>
-  <p class="intro">Le manuel du technicien de nuit. Il se complète à chaque version ; les valeurs sont celles de la 0.6.4.</p>
+  <p class="intro">Le manuel du technicien de nuit. Il se complète à chaque version ; les valeurs sont celles de la 0.7.0.</p>
   <div class="wiki">
     <nav aria-label="Sommaire du wiki">
       <a href="#debut">Premiers pas</a>
@@ -46,8 +46,8 @@
     <div>
 <section id="debut">
 <h2>Premiers pas</h2>
-<p>Vous commencez au poste de maintenance, au niveau 3. L'atrium est derrière la porte. Le but : faire disparaître les 4 200 kg de papier qui séparent le niveau 3 du niveau 2.</p>
-<ol><li>Descendez sur le papier et maintenez le clic gauche.</li><li>Mains pleines, allez au broyeur, dans l'angle nord-ouest du niveau 3. Appuyez sur <kbd>E</kbd>.</li><li>Prenez les sacs de confettis dans le bac grillagé et jetez-les dans la trappe du mur ouest.</li><li>Dépensez vos crédits à la borne, juste à côté.</li></ol><button class="shot" type="button"><img src="images/vente-960.webp" width="1920" height="1080" loading="lazy" alt="La trappe de vente, le broyeur, le bac à sacs et la borne"></button>
+<p>Vous commencez au poste de maintenance, au niveau 3. L'atrium est derrière la porte. Le but : faire disparaître 11 200 kg de papier, 4 200 du niveau 3 au niveau 2, puis 7 000 jusqu'au niveau 1.</p>
+<ol><li>Descendez sur le papier et maintenez le clic gauche.</li><li>Mains pleines, allez au broyeur, dans l'angle nord-ouest du niveau 3. Appuyez sur <kbd>E</kbd>.</li><li>Prenez les sacs de confettis dans le bac grillagé et jetez-les dans la trappe du mur ouest.</li><li>Dépensez vos crédits à la borne, juste à côté.</li></ol><p>En haut à droite, le pourcentage compte tout le papier détruit. Dessous, une coupe de l'immeuble montre où en est la marée, étage par étage.</p><button class="shot" type="button"><img src="images/vente-960.webp" width="1920" height="1080" loading="lazy" alt="La trappe de vente, le broyeur, le bac à sacs et la borne"></button>
 </section>
 
 <section id="commandes">
@@ -93,11 +93,14 @@
 
 <section id="immeuble">
 <h2>L'immeuble</h2>
-<p>Un atrium entouré de coursives. Le niveau 3 est au ras du papier au début ; le niveau 2 se découvre en descendant.</p><div class="scroll"><table><thead><tr><th>Lieu</th><th>Niveau</th><th>À savoir</th></tr></thead><tbody><tr><td>Poste de maintenance</td><td>3</td><td>Le départ. L'ordinateur affiche le relevé de service.</td></tr>
+<p>Un atrium entouré de coursives. Le niveau 3 est au ras du papier au début ; les niveaux 2 et 1 se découvrent en descendant.</p><div class="scroll"><table><thead><tr><th>Lieu</th><th>Niveau</th><th>À savoir</th></tr></thead><tbody><tr><td>Poste de maintenance</td><td>3</td><td>Le départ. L'ordinateur affiche le relevé de service.</td></tr>
 <tr><td>Broyeur, trappe et borne</td><td>3</td><td>Angle nord-ouest</td></tr>
 <tr><td>Local technique</td><td>3</td><td>Le tableau électrique principal</td></tr>
 <tr><td>Archives</td><td>3</td><td>Fermée. Il faut un badge.</td></tr>
-<tr><td>Bureaux 201 et 202</td><td>2</td><td>Derrière une porte à dégager</td></tr></tbody></table></div><button class="shot" type="button"><img src="images/couloir-960.webp" width="1920" height="1080" loading="lazy" alt="Le couloir des bureaux 201 et 202"></button>
+<tr><td>Bureaux 201 et 202</td><td>2</td><td>Derrière une porte à dégager</td></tr>
+<tr><td>Vestiaire</td><td>1</td><td>Juste sous le poste de maintenance</td></tr>
+<tr><td>Reprographie</td><td>1</td><td>Les machines impriment encore</td></tr>
+<tr><td>Bureau 101</td><td>1</td><td>Un bureau, un répondeur</td></tr></tbody></table></div><button class="shot" type="button"><img src="images/couloir-960.webp" width="1920" height="1080" loading="lazy" alt="Le couloir des bureaux 201 et 202"></button><h3>Ascenseur</h3><p>Sur le mur ouest, à l'arrêt au début. Il se remet en marche quand le niveau 2 est dégagé, et il est gratuit. Il dessert les niveaux 3 et 2, puis le 1 une fois sorti du papier. On y monte à deux.</p><button class="shot" type="button"><img src="images/ascenseur-960.webp" width="1920" height="1080" loading="lazy" alt="L'ascenseur du niveau 3, portes ouvertes"></button>
 </section>
 
 <section id="a-deux">
@@ -107,22 +110,22 @@
 
 <section id="trouvailles">
 <h2>Trouvailles</h2>
-<p>Onze objets, dont neuf pris dans le papier. Ils affleurent quand la marée baisse, ou plus tôt si vous creusez au bon endroit. <kbd>Tab</kbd> pour les relire.</p><details><summary>Voir la liste (révélations)</summary><div class="scroll"><table><thead><tr><th>Objet</th><th>Apparaît vers</th><th>Rapporte</th></tr></thead><tbody><tr><td>Monnaie de la cafétéria</td><td>4 % détruits</td><td>15 crédits</td></tr>
-<tr><td>Note de service</td><td>14 %</td><td></td></tr>
-<tr><td>Badge d'archiviste</td><td>26 %</td><td>Ouvre les Archives</td></tr>
-<tr><td>Caisse à outils</td><td>38 %</td><td>60 crédits</td></tr>
-<tr><td>Photo du personnel</td><td>44 %</td><td></td></tr>
-<tr><td>Dossier : A. Morel</td><td>50 %</td><td></td></tr>
-<tr><td>Enveloppe de prime</td><td>62 %</td><td>100 crédits</td></tr>
-<tr><td>Cassette de répondeur</td><td>74 %</td><td></td></tr>
-<tr><td>Montre arrêtée</td><td>88 %</td><td>40 crédits</td></tr>
+<p>Onze objets, dont neuf pris dans le papier. Ils affleurent quand la marée baisse, ou plus tôt si vous creusez au bon endroit. <kbd>Tab</kbd> pour les relire. Les pourcentages sont ceux affichés en haut à droite.</p><details><summary>Voir la liste (révélations)</summary><div class="scroll"><table><thead><tr><th>Objet</th><th>Apparaît vers</th><th>Rapporte</th></tr></thead><tbody><tr><td>Monnaie de la cafétéria</td><td>1,5 %</td><td>15 crédits</td></tr>
+<tr><td>Note de service</td><td>5 %</td><td></td></tr>
+<tr><td>Badge d'archiviste</td><td>10 %</td><td>Ouvre les Archives</td></tr>
+<tr><td>Caisse à outils</td><td>14 %</td><td>60 crédits</td></tr>
+<tr><td>Photo du personnel</td><td>16 %</td><td></td></tr>
+<tr><td>Dossier : A. Morel</td><td>19 %</td><td></td></tr>
+<tr><td>Enveloppe de prime</td><td>23 %</td><td>100 crédits</td></tr>
+<tr><td>Cassette de répondeur</td><td>28 %</td><td></td></tr>
+<tr><td>Montre arrêtée</td><td>33 %</td><td>40 crédits</td></tr>
 <tr><td>Registre des entrées</td><td>Salle Archives</td><td></td></tr>
 <tr><td>Caisse noire</td><td>Salle Archives</td><td>150 crédits</td></tr></tbody></table></div></details>
 </section>
 
 <section id="evenements">
 <h2>Événements</h2>
-<p>Certaines choses n'arrivent qu'une fois par partie. Mieux vaut les vivre avant de les lire.</p><details><summary>Voir les événements (révélations)</summary><ul><li><strong>Vers 10 %</strong> : le téléphone du poste sonne. Vous pouvez répondre.</li><li><strong>Vers 30 %</strong> : quelque chose passe sous le papier pendant que vous creusez.</li><li><strong>Vers 85 %</strong> : un effondrement rajoute 280 kg à la marée.</li></ul></details>
+<p>Certaines choses n'arrivent qu'une fois par partie. Mieux vaut les vivre avant de les lire.</p><details><summary>Voir les événements (révélations)</summary><ul><li><strong>Vers 4 %</strong> : le téléphone du poste sonne. Vous pouvez répondre.</li><li><strong>Vers 11 %</strong> : quelque chose passe sous le papier pendant que vous creusez.</li><li><strong>Vers 32 %</strong> : un effondrement rajoute 280 kg à la marée.</li></ul></details>
 </section>
 
 <section id="aide">
