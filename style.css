@@ -34,6 +34,10 @@ header a:not(.logo, .button):hover, header [aria-current] { color: var(--amber) 
 .gauge { margin-left: auto; color: var(--soft); font-size: 15px; font-variant-numeric: tabular-nums; }
 .gauge b { color: var(--amber); display: inline-block; min-width: 4.6em; text-align: right; }
 
+.lang { display: flex; gap: 4px; }
+header .lang a { min-width: 38px; padding: 6px 8px; text-align: center; font-size: 15px; line-height: 1.4; color: var(--soft); border: 1px solid var(--line); }
+header .lang a:hover, header .lang [aria-current] { border-color: var(--amber); }
+
 .button { display: inline-flex; align-items: center; min-height: 52px; padding: 8px 26px; font: 700 19px/1.2 var(--sign); text-decoration: none; background: var(--amber); color: #1a1006; border: 2px solid var(--amber); }
 .button:hover { background: #ffc566; border-color: #ffc566; }
 .button.quiet { background: #0a1113e6; color: var(--amber); }
@@ -78,8 +82,8 @@ dialog button { position: absolute; top: 14px; right: 14px; }
 time { color: var(--soft); font-size: 15px; }
 .version { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 8px 40px; padding-block: 34px; border-top: 1px solid var(--line); }
 .version h2 { font-size: 30px; }
+.news h3, .version h2 { color: var(--amber); }
 .version ul { margin: 0; max-width: 72ch; }
-.version .number { color: var(--amber); display: block; }
 
 .steps { padding-left: 1.3em; margin: 0; }
 .steps li { margin-bottom: 14px; padding-left: 6px; }
@@ -107,7 +111,7 @@ code { overflow-wrap: anywhere; color: var(--paper); }
 footer { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding-block: 36px; border-top: 1px solid var(--line); color: var(--soft); }
 footer p { margin: 0 auto 0 0; }
 
-@media (max-width: 1040px) { .gauge { display: none; } header .button { margin-left: auto; } }
+@media (max-width: 1040px) { .gauge { display: none; } .lang { margin-left: auto; } }
 @media (max-width: 800px) {
   .split, .news, .version, .wiki { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .wiki nav { position: static; columns: 2; }
@@ -116,8 +120,9 @@ footer p { margin: 0 auto 0 0; }
 @media (max-width: 600px) {
   body { font-size: 16px; }
   html { scroll-padding-top: 116px; }
-  header { flex-wrap: wrap; column-gap: 22px; padding-block: 8px 2px; }
-  header .button { order: 1; }
+  header { flex-wrap: wrap; column-gap: 14px; padding-block: 8px 2px; }
+  header .button { order: 1; margin-left: auto; }
+  .lang { order: 2; }
   header a:not(.logo, .button) { order: 2; }
   header::after { content: ""; order: 1; flex-basis: 100%; }
   .loop { grid-template-columns: minmax(0, 1fr); }

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIGHT SHRED wiki</title>
+<meta name="description" content="Controls, tools, robots, co-op and finds: the NIGHT SHRED manual.">
+<meta property="og:title" content="NIGHT SHRED wiki">
+<meta property="og:description" content="Controls, tools, robots, co-op and finds: the NIGHT SHRED manual.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aimsteyz.github.io/night-shred-site/en/wiki.html">
+<meta property="og:image" content="https://aimsteyz.github.io/night-shred-site/images/fiche.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a1113">
+<link rel="alternate" hreflang="fr" href="https://aimsteyz.github.io/night-shred-site/wiki.html">
+<link rel="alternate" hreflang="en" href="https://aimsteyz.github.io/night-shred-site/en/wiki.html">
+<link rel="icon" href="../images/icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Skip to content</a>
+<header>
+  <a class="logo" href="index.html"><img src="../images/logo.svg" alt="NIGHT SHRED, home" width="1930" height="754"></a>
+  <a href="index.html#jeu">The game</a>
+  <a href="wiki.html" aria-current="page">Wiki</a>
+  <a href="nouveautes.html">Updates</a>
+  <span class="gauge" aria-hidden="true">Paper destroyed <b>0.0%</b></span>
+  <nav class="lang" aria-label="Language"><a href="../wiki.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="wiki.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a></nav>
+  <a class="button" href="index.html#telecharger">Download</a>
+</header>
+<main id="contenu">
+<div class="band">
+  <h1 style="font-size:clamp(36px,5vw,56px)">Wiki</h1>
+  <p class="intro">The night technician's manual. It grows with every version; the values are those of 0.7.3. The game is in French for now, so its menus do not match these names yet.</p>
+  <div class="wiki">
+    <nav aria-label="Wiki contents">
+      <a href="#debut">First steps</a>
+      <a href="#commandes">Controls</a>
+      <a href="#outils">Tools</a>
+      <a href="#broyeur">Shredder and sales</a>
+      <a href="#robots">Robots</a>
+      <a href="#technicien">Luck and bargaining</a>
+      <a href="#immeuble">The building</a>
+      <a href="#a-deux">Playing co-op</a>
+      <a href="#trouvailles">Finds</a>
+      <a href="#evenements">Events</a>
+      <a href="#aide">Saves and settings</a>
+    </nav>
+    <div>
+<section id="debut">
+<h2>First steps</h2>
+<p>You start in the maintenance office, on level 3. The atrium is behind the door. The goal: get rid of 11,200 kg of paper, 4,200 from level 3 down to level 2, then 7,000 down to level 1.</p>
+<ol><li>Step down onto the paper and hold the left mouse button.</li><li>Once your hands are full, go to the shredder, in the northwest corner of level 3. Press <kbd>E</kbd>.</li><li>Take the bags of confetti from the wire cage and throw them into the chute in the west wall.</li><li>Spend your credits at the kiosk, right next to it.</li></ol><p>At the top right, the percentage counts all the paper destroyed. Below it, a cross-section of the building shows where the tide stands, floor by floor.</p><button class="shot" type="button"><img src="../images/vente-960.webp" width="1920" height="1080" loading="lazy" alt="The sales chute, the shredder, the bag cage and the kiosk"></button>
+</section>
+
+<section id="commandes">
+<h2>Controls</h2>
+<div class="scroll"><table><thead><tr><th>Key</th><th>Action</th></tr></thead><tbody><tr><td><kbd>WASD / ZQSD</kbd></td><td>Move</td></tr>
+<tr><td><kbd>Mouse</kbd></td><td>Look around</td></tr>
+<tr><td><kbd>Shift</kbd></td><td>Run</td></tr>
+<tr><td><kbd>Left click</kbd></td><td>Gather paper (hold), with any tool</td></tr>
+<tr><td><kbd>E</kbd></td><td>Interact; hold to clear a shredder jam</td></tr>
+<tr><td><kbd>F</kbd></td><td>Flashlight</td></tr>
+<tr><td><kbd>Tab</kbd></td><td>Finds</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Pause, or close a screen</td></tr>
+<tr><td><kbd>F11</kbd></td><td>Fullscreen or window</td></tr></tbody></table></div>
+</section>
+
+<section id="outils">
+<h2>Tools</h2>
+<p>Everything is on sale from the start, in any order you like. Each tool has four storage levels and four speed levels. A new tool always beats the previous one fully upgraded.</p><div class="scroll"><table><thead><tr><th>Tool</th><th>Price</th><th>Storage, from start to maximum</th><th>Speed, from start to maximum</th></tr></thead><tbody><tr><td>Hands</td><td>Free</td><td>5 to 10 kg</td><td>2.5 to 4 kg/s</td></tr>
+<tr><td>Bin</td><td>40 credits</td><td>12 to 20 kg</td><td>4.2 to 5.4 kg/s</td></tr>
+<tr><td>Shovel</td><td>80 credits</td><td>22 to 34 kg</td><td>5.5 to 7.6 kg/s</td></tr>
+<tr><td>Hand truck</td><td>150 credits</td><td>36 to 62 kg</td><td>8 to 10.8 kg/s</td></tr>
+<tr><td>Vacuum</td><td>500 credits</td><td>70 to 125 kg</td><td>11 to 30 kg/s</td></tr></tbody></table></div><ul><li>The <strong>shovel</strong> takes a big chunk with each scoop instead of picking up continuously.</li><li>The <strong>press</strong> (180 credits) increases the load of the hand truck and the vacuum, by 20 to 60%.</li><li>To switch tools: the “Select” button on the kiosk. Your load has to fit in the tool you choose.</li></ul><button class="shot" type="button"><img src="../images/borne-960.webp" width="1920" height="1080" loading="lazy" alt="The Tools page of the kiosk"></button>
+</section>
+
+<section id="broyeur">
+<h2>Shredder and sales</h2>
+<p>One kilo of shredded paper makes one kilo of confetti, so one credit. You cannot carry paper and bags at the same time.</p><div class="scroll"><table><thead><tr><th>Equipment</th><th>Start</th><th>Maximum</th></tr></thead><tbody><tr><td>Hopper</td><td>20 kg</td><td>200 kg</td></tr>
+<tr><td>Throughput</td><td>0.6 kg/s</td><td>6.5 kg/s</td></tr>
+<tr><td>Jams</td><td>about every 250 kg</td><td>about every 1,600 kg</td></tr>
+<tr><td>Bag size</td><td>20 kg</td><td>100 kg</td></tr>
+<tr><td>Bags carried</td><td>1</td><td>5</td></tr></tbody></table></div><ul><li>The first jam comes at around 150 kg. The machine rings: hold <kbd>E</kbd> in front of it to get it going again.</li><li>The <strong>sales rail</strong> (900 credits) sells a bag every 8 seconds, all by itself.</li></ul><h3>Duct, 1,200 credits</h3><p>A clear pipe links the tide to the shredder. Its mouth follows the paper down, in the northwest corner of the atrium: hold <kbd>E</kbd> in front of it to send your load to the hopper without climbing back up, from 6 kg/s at the start to 28 kg/s at most. The hopper still has its limit; jams, bags and sales are still handled on level 3.</p>
+</section>
+
+<section id="robots">
+<h2>Robots</h2>
+<h3>Digger, 300 credits</h3><p>It roams the tide, shreds it on the spot (0.8 to 3.4 kg/s) and leaves bags marked with a flag, for you to carry to the chute. At three bags, it stops and waits for you. <kbd>E</kbd> turns it off or back on.</p><button class="shot" type="button"><img src="../images/creuseur-pres-960.webp" width="1920" height="1080" loading="lazy" alt="The digger at work on the tide"></button><h3>Porter, 200 credits</h3><p>It carries bags from the shredder to the chute, one per trip: 40 seconds at the start, 12 at best. Cheaper than the rail, but slower.</p>
+</section>
+
+<section id="technicien">
+<h2>Luck and bargaining</h2>
+<p>On the “Character” page of the kiosk. With two players, these skills are shared.</p><ul><li><strong>Valuable papers</strong>: you find them while picking up. Each one goes along with your load, turns a bag gold and earns 12 extra credits.</li><li><strong>Luck</strong>: one valuable paper about every 100 kg at the start, every 28 kg at most.</li><li><strong>Bargaining</strong>: each kilo sells for up to 50% more.</li></ul>
+</section>
+
+<section id="immeuble">
+<h2>The building</h2>
+<p>An atrium surrounded by walkways. Level 3 is flush with the paper at first; levels 2 and 1 are uncovered on the way down.</p><div class="scroll"><table><thead><tr><th>Place</th><th>Level</th><th>Good to know</th></tr></thead><tbody><tr><td>Maintenance office</td><td>3</td><td>Where you start. The computer shows your service record.</td></tr>
+<tr><td>Shredder, chute and kiosk</td><td>3</td><td>Northwest corner</td></tr>
+<tr><td>Technical room</td><td>3</td><td>The main electrical panel</td></tr>
+<tr><td>Archives</td><td>3</td><td>Locked. You need a badge.</td></tr>
+<tr><td>Offices 201 and 202</td><td>2</td><td>Behind a door to dig out</td></tr>
+<tr><td>Locker room</td><td>1</td><td>Right below the maintenance office</td></tr>
+<tr><td>Print room</td><td>1</td><td>The machines are still printing</td></tr>
+<tr><td>Office 101</td><td>1</td><td>A desk, an answering machine</td></tr></tbody></table></div><button class="shot" type="button"><img src="../images/couloir-960.webp" width="1920" height="1080" loading="lazy" alt="The corridor to offices 201 and 202"></button><h3>Elevator</h3><p>On the west wall, out of service at first. It starts running again once level 2 is cleared, and it is free. It serves levels 3 and 2, then level 1 once it is out of the paper. Two can ride at once.</p><button class="shot" type="button"><img src="../images/ascenseur-960.webp" width="1920" height="1080" loading="lazy" alt="The level 3 elevator, doors open"></button>
+</section>
+
+<section id="a-deux">
+<h2>Playing co-op</h2>
+<ol><li>The host chooses “Play co-op”, then “Host”. Their code appears; they can find it again with <kbd>Esc</kbd>.</li><li>The other player chooses “Play co-op”, types the code and clicks “Join”.</li></ol><ul><li>Both sides need the same version of the game. No port to open.</li><li>The co-op game is saved on the host's computer, separately from their solo game. They can keep going alone.</li><li>Online, <kbd>Esc</kbd> does not pause the game.</li><li>The relay cuts a session after about 2 hours. The host carries on alone and can open the game again.</li></ul>
+</section>
+
+<section id="trouvailles">
+<h2>Finds</h2>
+<p>Fifteen objects, thirteen of them caught in the paper. They surface as the tide goes down, or sooner if you dig in the right place. <kbd>Tab</kbd> to read them again. The percentages are the ones shown at the top right.</p><details><summary>See the list (spoilers)</summary><div class="scroll"><table><thead><tr><th>Object</th><th>Appears around</th><th>Gives</th></tr></thead><tbody><tr><td>Cafeteria change</td><td>1.5%</td><td>15 credits</td></tr>
+<tr><td>Staff memo</td><td>5%</td><td></td></tr>
+<tr><td>Archivist's badge</td><td>10%</td><td>Opens the Archives</td></tr>
+<tr><td>Toolbox</td><td>14%</td><td>60 credits</td></tr>
+<tr><td>Staff photo</td><td>16%</td><td></td></tr>
+<tr><td>File: A. Morel</td><td>19%</td><td></td></tr>
+<tr><td>Bonus envelope</td><td>23%</td><td>100 credits</td></tr>
+<tr><td>Answering machine tape</td><td>28%</td><td></td></tr>
+<tr><td>Stopped watch</td><td>33%</td><td>40 credits</td></tr>
+<tr><td>Work jacket</td><td>47%</td><td></td></tr>
+<tr><td>Shredder logbook</td><td>59%</td><td></td></tr>
+<tr><td>Headphones</td><td>81%</td><td>With the tape, they make the answering machine in office 101 work</td></tr>
+<tr><td>Weighing slip</td><td>91%</td><td></td></tr>
+<tr><td>Entry log</td><td>Archives room</td><td></td></tr>
+<tr><td>Slush fund</td><td>Archives room</td><td>150 credits</td></tr></tbody></table></div></details>
+</section>
+
+<section id="evenements">
+<h2>Events</h2>
+<p>Some things only happen once per game. Better to live them before reading about them.</p><details><summary>See the events (spoilers)</summary><ul><li><strong>Around 4%</strong>: the phone in the maintenance office rings. You can answer it.</li><li><strong>Around 11%</strong>: something moves under the paper while you dig.</li><li><strong>Around 32%</strong>: a collapse adds 280 kg to the tide.</li><li><strong>Around 69%</strong>: a stained bag surfaces. It takes both hands and cannot be sold; throw it into the chute.</li></ul></details>
+</section>
+
+<section id="aide">
+<h2>Saves and settings</h2>
+<h3>Where is my save?</h3><p>In <code>%APPDATA%\Godot\app_userdata\NIGHT SHRED</code>. The game saves every 30 seconds, after every purchase or find, when you pause and when you quit. You always start again from the maintenance office.</p><h3>An effect bothers me</h3><p>Menu, then “Accessibility”: fog and camera shake can be turned off. Head bobbing is set in the menu. “Retro rendering” adds big, old-school pixels.</p><h3>Co-op does not work</h3><p>Check that <code>nodetunnel.dll</code> is in the same folder as the game, and that you both have the same version.</p>
+</section>
+    </div>
+  </div>
+</div>
+</main>
+<footer>
+  <p>NIGHT SHRED, a free game in development.</p>
+  <a href="index.html#telecharger">Download</a>
+  <a href="wiki.html">Wiki</a>
+  <a href="nouveautes.html">Updates</a>
+</footer>
+<dialog aria-label="Full-size screenshot"><img src="data:," alt=""><button class="button" type="button">Close</button></dialog>
+<script src="../site.js"></script>
+</body>
+</html>
