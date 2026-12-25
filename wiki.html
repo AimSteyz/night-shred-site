@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wiki de NIGHT SHRED</title>
-<meta name="description" content="Commandes, outils, robots, jeu à deux et trouvailles : le manuel de NIGHT SHRED.">
+<meta name="description" content="Commandes, outils, capacités, jeu à deux et trouvailles : le manuel de NIGHT SHRED.">
 <meta property="og:title" content="Wiki de NIGHT SHRED">
-<meta property="og:description" content="Commandes, outils, robots, jeu à deux et trouvailles : le manuel de NIGHT SHRED.">
+<meta property="og:description" content="Commandes, outils, capacités, jeu à deux et trouvailles : le manuel de NIGHT SHRED.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aimsteyz.github.io/night-shred-site/wiki.html">
 <meta property="og:image" content="https://aimsteyz.github.io/night-shred-site/images/fiche.jpg">
@@ -31,14 +31,14 @@
 <main id="contenu">
 <div class="band">
   <h1 style="font-size:clamp(36px,5vw,56px)">Wiki</h1>
-  <p class="intro">Le manuel du technicien de nuit. Il se complète à chaque version ; les valeurs sont celles de la 0.7.4.</p>
+  <p class="intro">Le manuel du technicien de nuit. Il se complète à chaque version ; les valeurs sont celles de la 0.8.0.</p>
   <div class="wiki">
     <nav aria-label="Sommaire du wiki">
       <a href="#debut">Premiers pas</a>
       <a href="#commandes">Commandes</a>
       <a href="#outils">Outils</a>
       <a href="#broyeur">Broyeur et vente</a>
-      <a href="#robots">Robots</a>
+      <a href="#robots">Creuseur et pince</a>
       <a href="#technicien">Chance et négociation</a>
       <a href="#immeuble">L'immeuble</a>
       <a href="#a-deux">Jouer à deux</a>
@@ -50,7 +50,7 @@
 <section id="debut">
 <h2>Premiers pas</h2>
 <p>Vous commencez au poste de maintenance, au niveau 3. L'atrium est derrière la porte. Le but : faire disparaître 11 200 kg de papier, 4 200 du niveau 3 au niveau 2, puis 7 000 jusqu'au niveau 1.</p>
-<ol><li>Descendez sur le papier et maintenez le clic gauche.</li><li>Mains pleines, allez au broyeur, dans l'angle nord-ouest du niveau 3. Appuyez sur <kbd>E</kbd>.</li><li>Prenez les sacs de confettis dans le bac grillagé et jetez-les dans la trappe du mur ouest.</li><li>Dépensez vos crédits à la borne, juste à côté.</li></ol><p>En haut à droite, le pourcentage compte tout le papier détruit. Dessous, une coupe de l'immeuble montre où en est la marée, étage par étage.</p><button class="shot" type="button"><img src="images/vente-960.webp" width="1920" height="1080" loading="lazy" alt="La trappe de vente, le broyeur, le bac à sacs et la borne"></button>
+<ol><li>Descendez sur le papier et maintenez le clic gauche.</li><li>Mains pleines, allez au broyeur, dans l'angle nord-ouest du niveau 3. Appuyez sur <kbd>E</kbd>.</li><li>Prenez les sacs de confettis dans le bac grillagé et jetez-les dans la trappe du mur ouest.</li><li>Dépensez vos crédits à la borne, juste à côté.</li></ol><p>En haut à droite, le pourcentage compte tout le papier détruit. Dessous, une coupe de l'immeuble montre où en est la marée, étage par étage.</p><button class="shot" type="button"><img src="images/vente-960.webp" width="1920" height="1080" loading="lazy" alt="La trappe de vente, le broyeur et le bac à sacs, sous la pince"></button>
 </section>
 
 <section id="commandes">
@@ -69,29 +69,33 @@
 <section id="outils">
 <h2>Outils</h2>
 <p>Tout est en vente dès le début, dans l'ordre que vous voulez. Chaque outil a quatre niveaux de stockage et quatre de vitesse. Un outil neuf fait toujours mieux que le précédent poussé à fond.</p><div class="scroll"><table><thead><tr><th>Outil</th><th>Prix</th><th>Stockage, du départ au maximum</th><th>Vitesse, du départ au maximum</th></tr></thead><tbody><tr><td>Mains</td><td>Gratuit</td><td>5 à 10 kg</td><td>2,5 à 4 kg/s</td></tr>
-<tr><td>Bac</td><td>40 crédits</td><td>12 à 20 kg</td><td>4,2 à 5,4 kg/s</td></tr>
-<tr><td>Pelle</td><td>80 crédits</td><td>22 à 34 kg</td><td>5,5 à 7,6 kg/s</td></tr>
-<tr><td>Diable</td><td>150 crédits</td><td>36 à 62 kg</td><td>8 à 10,8 kg/s</td></tr>
-<tr><td>Aspirateur</td><td>500 crédits</td><td>70 à 125 kg</td><td>11 à 30 kg/s</td></tr></tbody></table></div><ul><li>La <strong>pelle</strong> prend un gros paquet à chaque coup au lieu de ramasser en continu.</li><li>La <strong>presse</strong> (180 crédits) augmente la charge du diable et de l'aspirateur, de 20 à 60 %.</li><li>Pour changer d'outil : bouton « Sélectionner » de la borne. Votre charge doit tenir dans l'outil choisi.</li></ul><button class="shot" type="button"><img src="images/borne-960.webp" width="1920" height="1080" loading="lazy" alt="La page Outils de la borne"></button>
+<tr><td>Bac</td><td>50 crédits</td><td>12 à 20 kg</td><td>4,2 à 5,4 kg/s</td></tr>
+<tr><td>Pelle</td><td>130 crédits</td><td>22 à 34 kg</td><td>5,5 à 7,6 kg/s</td></tr>
+<tr><td>Diable</td><td>300 crédits</td><td>36 à 62 kg</td><td>8 à 10,8 kg/s</td></tr>
+<tr><td>Aspirateur</td><td>900 crédits</td><td>70 à 125 kg</td><td>11 à 30 kg/s</td></tr></tbody></table></div><ul><li>La <strong>pelle</strong> prend un gros paquet à chaque coup au lieu de ramasser en continu.</li><li>Pour changer d'outil : bouton « Prendre en main » de la borne. Votre charge doit tenir dans l'outil choisi.</li><li>À la borne, la liste est à gauche et l'objet choisi à droite. Le vert signale ce que vous pouvez acheter tout de suite.</li></ul><button class="shot" type="button"><img src="images/borne-960.webp" width="1920" height="1080" loading="lazy" alt="La borne, avec le diable choisi dans la liste"></button><h3>Capacités</h3><p>Un outil dont le stockage et la vitesse sont au maximum peut débloquer sa capacité, et change d'aspect. Elle est annoncée dès le début, derrière un cadenas.</p><div class="scroll"><table><thead><tr><th>Outil</th><th>Capacité</th><th>Prix</th><th>Effet</th></tr></thead><tbody><tr><td>Mains</td><td>Fouille</td><td>30 crédits</td><td>Deux fois plus de papiers de valeur</td></tr>
+<tr><td>Bac</td><td>Raclage</td><td>60 crédits</td><td>Se remplit en marchant dans le papier</td></tr>
+<tr><td>Pelle</td><td>Lancer</td><td>120 crédits</td><td>Vise le broyeur de loin, avec <kbd>E</kbd></td></tr>
+<tr><td>Diable</td><td>Double plateau</td><td>240 crédits</td><td>Porte papier et sacs ensemble</td></tr>
+<tr><td>Aspirateur</td><td>Turbo</td><td>450 crédits</td><td>Trois fois plus fort pendant 3 secondes, puis 8 secondes de repos pour le recharger</td></tr></tbody></table></div><button class="shot" type="button"><img src="images/double-plateau-960.webp" width="1920" height="1080" loading="lazy" alt="Le diable chargé de papier, avec deux sacs sur son second plateau"></button>
 </section>
 
 <section id="broyeur">
 <h2>Broyeur et vente</h2>
-<p>Un kilo de papier broyé donne un kilo de confettis, donc un crédit. On ne porte pas de papier et de sacs à la fois.</p><div class="scroll"><table><thead><tr><th>Installation</th><th>Départ</th><th>Maximum</th></tr></thead><tbody><tr><td>Cuve</td><td>20 kg</td><td>200 kg</td></tr>
+<p>Un kilo de papier broyé donne un kilo de confettis, donc un crédit. On ne porte pas de papier et de sacs à la fois, sauf avec le double plateau du diable.</p><div class="scroll"><table><thead><tr><th>Installation</th><th>Départ</th><th>Maximum</th></tr></thead><tbody><tr><td>Cuve</td><td>20 kg</td><td>200 kg</td></tr>
 <tr><td>Débit</td><td>0,6 kg/s</td><td>6,5 kg/s</td></tr>
-<tr><td>Bourrage</td><td>tous les 250 kg environ</td><td>tous les 1 600 kg environ</td></tr>
+<tr><td>Bourrage</td><td>tous les 250 kg environ</td><td>tous les 4 000 kg environ</td></tr>
 <tr><td>Taille des sacs</td><td>20 kg</td><td>100 kg</td></tr>
-<tr><td>Sacs portés</td><td>1</td><td>5</td></tr></tbody></table></div><ul><li>Le premier bourrage arrive vers 150 kg. La machine sonne : maintenez <kbd>E</kbd> devant elle pour la relancer.</li><li>Le <strong>rail de vente</strong> (900 crédits) vend un sac toutes les 8 secondes, tout seul.</li></ul><h3>Conduit, 1 200 crédits</h3><p>Un tuyau transparent relie la marée au broyeur. Sa bouche suit le papier, dans l'angle nord-ouest de l'atrium : maintenez <kbd>E</kbd> devant elle pour envoyer votre charge à la cuve sans remonter, de 6 kg/s au départ à 28 kg/s au maximum. La cuve reste limitée ; les bourrages, les sacs et la vente se règlent toujours au niveau 3.</p>
+<tr><td>Sacs portés</td><td>1</td><td>5</td></tr></tbody></table></div><ul><li>Le premier bourrage arrive vers 150 kg. La machine sonne : maintenez <kbd>E</kbd> devant elle pour la relancer.</li></ul><h3>Conduit, 900 crédits</h3><p>Un tuyau transparent relie la marée au broyeur. Sa bouche suit le papier, dans l'angle nord-ouest de l'atrium : maintenez <kbd>E</kbd> devant elle pour envoyer votre charge à la cuve sans remonter, de 6 kg/s au départ à 28 kg/s au maximum. La cuve reste limitée ; les bourrages, les sacs et la vente se règlent toujours au niveau 3.</p>
 </section>
 
 <section id="robots">
-<h2>Robots</h2>
-<h3>Creuseur, 300 crédits</h3><p>Il parcourt la marée, la broie sur place (0,8 à 3,4 kg/s) et laisse des sacs marqués d'un fanion, à porter à la trappe. À trois sacs, il s'arrête et vous attend. <kbd>E</kbd> l'éteint ou le rallume.</p><button class="shot" type="button"><img src="images/creuseur-pres-960.webp" width="1920" height="1080" loading="lazy" alt="Le creuseur au travail sur la marée"></button><h3>Magasinier, 200 crédits</h3><p>Il porte les sacs du broyeur à la trappe, un par tournée : 40 secondes au départ, 12 au maximum. Moins cher que le rail, mais plus lent.</p>
+<h2>Creuseur et pince</h2>
+<h3>Creuseur, 350 crédits</h3><p>Il parcourt la marée, la broie sur place (0,8 à 3,4 kg/s) et laisse des sacs marqués d'un fanion, à porter à la trappe. À trois sacs, il s'arrête et vous attend. <kbd>E</kbd> l'éteint ou le rallume.</p><button class="shot" type="button"><img src="images/creuseur-pres-960.webp" width="1920" height="1080" loading="lazy" alt="Le creuseur au travail sur la marée"></button><h3>Pince, 1 000 crédits</h3><p>Suspendue au plafond, elle monte les sacs du creuseur à la trappe et les vend, un par tournée : 60 secondes au départ, 25 au maximum. Une fois à fond, « Double service » (350 crédits) lui fait aussi prendre les sacs du broyeur.</p><button class="shot" type="button"><img src="images/pince-960.webp" width="1920" height="1080" loading="lazy" alt="La pince remonte un sac au-dessus de la marée"></button>
 </section>
 
 <section id="technicien">
 <h2>Chance et négociation</h2>
-<p>Page « Personnage » de la borne. À deux, ces qualités sont communes.</p><ul><li><strong>Papiers de valeur</strong> : on en trouve en ramassant. Chacun part avec la charge, dore un sac et rapporte 12 crédits de plus.</li><li><strong>Chance</strong> : un papier de valeur tous les 100 kg environ au départ, tous les 28 kg au maximum.</li><li><strong>Négociation</strong> : le kilo se vend jusqu'à 50 % plus cher.</li></ul>
+<p>Section « Personnage » de la borne. À deux, ces qualités sont communes.</p><ul><li><strong>Papiers de valeur</strong> : on en trouve en ramassant. Chacun part avec la charge, dore un sac et rapporte 12 crédits de plus.</li><li><strong>Chance</strong> : un papier de valeur tous les 100 kg environ au départ, tous les 28 kg au maximum. Deux fois plus souvent à mains nues, avec la fouille.</li><li><strong>Négociation</strong> : le kilo se vend jusqu'à 50 % plus cher.</li></ul>
 </section>
 
 <section id="immeuble">

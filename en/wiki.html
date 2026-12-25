@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NIGHT SHRED wiki</title>
-<meta name="description" content="Controls, tools, robots, co-op and finds: the NIGHT SHRED manual.">
+<meta name="description" content="Controls, tools, abilities, co-op and finds: the NIGHT SHRED manual.">
 <meta property="og:title" content="NIGHT SHRED wiki">
-<meta property="og:description" content="Controls, tools, robots, co-op and finds: the NIGHT SHRED manual.">
+<meta property="og:description" content="Controls, tools, abilities, co-op and finds: the NIGHT SHRED manual.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aimsteyz.github.io/night-shred-site/en/wiki.html">
 <meta property="og:image" content="https://aimsteyz.github.io/night-shred-site/images/fiche.jpg">
@@ -31,14 +31,14 @@
 <main id="contenu">
 <div class="band">
   <h1 style="font-size:clamp(36px,5vw,56px)">Wiki</h1>
-  <p class="intro">The night technician's manual. It grows with every version; the values are those of 0.7.4.</p>
+  <p class="intro">The night technician's manual. It grows with every version; the values are those of 0.8.0.</p>
   <div class="wiki">
     <nav aria-label="Wiki contents">
       <a href="#debut">First steps</a>
       <a href="#commandes">Controls</a>
       <a href="#outils">Tools</a>
       <a href="#broyeur">Shredder and sales</a>
-      <a href="#robots">Robots</a>
+      <a href="#robots">Digger and claw</a>
       <a href="#technicien">Luck and bargaining</a>
       <a href="#immeuble">The building</a>
       <a href="#a-deux">Playing co-op</a>
@@ -50,7 +50,7 @@
 <section id="debut">
 <h2>First steps</h2>
 <p>You start in the maintenance office, on level 3. The atrium is behind the door. The goal: get rid of 11,200 kg of paper, 4,200 from level 3 down to level 2, then 7,000 down to level 1.</p>
-<ol><li>Step down onto the paper and hold the left mouse button.</li><li>Once your hands are full, go to the shredder, in the northwest corner of level 3. Press <kbd>E</kbd>.</li><li>Take the bags of confetti from the wire cage and throw them into the chute in the west wall.</li><li>Spend your credits at the kiosk, right next to it.</li></ol><p>At the top right, the percentage counts all the paper destroyed. Below it, a cross-section of the building shows where the tide stands, floor by floor.</p><button class="shot" type="button"><img src="../images/vente-960.webp" width="1920" height="1080" loading="lazy" alt="The sales chute, the shredder, the bag cage and the kiosk"></button>
+<ol><li>Step down onto the paper and hold the left mouse button.</li><li>Once your hands are full, go to the shredder, in the northwest corner of level 3. Press <kbd>E</kbd>.</li><li>Take the bags of confetti from the wire cage and throw them into the chute in the west wall.</li><li>Spend your credits at the kiosk, right next to it.</li></ol><p>At the top right, the percentage counts all the paper destroyed. Below it, a cross-section of the building shows where the tide stands, floor by floor.</p><button class="shot" type="button"><img src="../images/vente-960.webp" width="1920" height="1080" loading="lazy" alt="The sales chute, the shredder and the bag cage, under the claw"></button>
 </section>
 
 <section id="commandes">
@@ -69,29 +69,33 @@
 <section id="outils">
 <h2>Tools</h2>
 <p>Everything is on sale from the start, in any order you like. Each tool has four storage levels and four speed levels. A new tool always beats the previous one fully upgraded.</p><div class="scroll"><table><thead><tr><th>Tool</th><th>Price</th><th>Storage, from start to maximum</th><th>Speed, from start to maximum</th></tr></thead><tbody><tr><td>Hands</td><td>Free</td><td>5 to 10 kg</td><td>2.5 to 4 kg/s</td></tr>
-<tr><td>Bin</td><td>40 credits</td><td>12 to 20 kg</td><td>4.2 to 5.4 kg/s</td></tr>
-<tr><td>Shovel</td><td>80 credits</td><td>22 to 34 kg</td><td>5.5 to 7.6 kg/s</td></tr>
-<tr><td>Hand truck</td><td>150 credits</td><td>36 to 62 kg</td><td>8 to 10.8 kg/s</td></tr>
-<tr><td>Vacuum</td><td>500 credits</td><td>70 to 125 kg</td><td>11 to 30 kg/s</td></tr></tbody></table></div><ul><li>The <strong>shovel</strong> takes a big chunk with each scoop instead of picking up continuously.</li><li>The <strong>press</strong> (180 credits) increases the load of the hand truck and the vacuum, by 20 to 60%.</li><li>To switch tools: the “Select” button on the kiosk. Your load has to fit in the tool you choose.</li></ul><button class="shot" type="button"><img src="../images/borne-960.webp" width="1920" height="1080" loading="lazy" alt="The Tools page of the kiosk"></button>
+<tr><td>Bin</td><td>50 credits</td><td>12 to 20 kg</td><td>4.2 to 5.4 kg/s</td></tr>
+<tr><td>Shovel</td><td>130 credits</td><td>22 to 34 kg</td><td>5.5 to 7.6 kg/s</td></tr>
+<tr><td>Hand truck</td><td>300 credits</td><td>36 to 62 kg</td><td>8 to 10.8 kg/s</td></tr>
+<tr><td>Vacuum</td><td>900 credits</td><td>70 to 125 kg</td><td>11 to 30 kg/s</td></tr></tbody></table></div><ul><li>The <strong>shovel</strong> takes a big chunk with each scoop instead of picking up continuously.</li><li>To switch tools: the “Take in hand” button on the kiosk. Your load has to fit in the tool you choose.</li><li>On the kiosk, the list is on the left and the chosen item on the right. Green marks what you can buy right now.</li></ul><button class="shot" type="button"><img src="../images/borne-en-960.webp" width="1920" height="1080" loading="lazy" alt="The kiosk, with the hand truck chosen in the list"></button><h3>Abilities</h3><p>Once a tool's storage and speed are both at their maximum, you can unlock its ability, and the tool changes its look. It is shown from the start, behind a padlock.</p><div class="scroll"><table><thead><tr><th>Tool</th><th>Ability</th><th>Price</th><th>Effect</th></tr></thead><tbody><tr><td>Hands</td><td>Searching</td><td>30 credits</td><td>Twice as many valuable papers</td></tr>
+<tr><td>Bin</td><td>Scraping</td><td>60 credits</td><td>Fills up as you walk through paper</td></tr>
+<tr><td>Shovel</td><td>Throw</td><td>120 credits</td><td>Aim at the shredder from afar, with <kbd>E</kbd></td></tr>
+<tr><td>Hand truck</td><td>Double deck</td><td>240 credits</td><td>Carries paper and bags together</td></tr>
+<tr><td>Vacuum</td><td>Turbo</td><td>450 credits</td><td>Three times stronger for 3 seconds, then 8 seconds of rest to recharge it</td></tr></tbody></table></div><button class="shot" type="button"><img src="../images/double-plateau-en-960.webp" width="1920" height="1080" loading="lazy" alt="The hand truck loaded with paper, with two bags on its second deck"></button>
 </section>
 
 <section id="broyeur">
 <h2>Shredder and sales</h2>
-<p>One kilo of shredded paper makes one kilo of confetti, so one credit. You cannot carry paper and bags at the same time.</p><div class="scroll"><table><thead><tr><th>Equipment</th><th>Start</th><th>Maximum</th></tr></thead><tbody><tr><td>Hopper</td><td>20 kg</td><td>200 kg</td></tr>
+<p>One kilo of shredded paper makes one kilo of confetti, so one credit. You cannot carry paper and bags at the same time, except with the hand truck's double deck.</p><div class="scroll"><table><thead><tr><th>Equipment</th><th>Start</th><th>Maximum</th></tr></thead><tbody><tr><td>Hopper</td><td>20 kg</td><td>200 kg</td></tr>
 <tr><td>Throughput</td><td>0.6 kg/s</td><td>6.5 kg/s</td></tr>
-<tr><td>Jams</td><td>about every 250 kg</td><td>about every 1,600 kg</td></tr>
+<tr><td>Jams</td><td>about every 250 kg</td><td>about every 4,000 kg</td></tr>
 <tr><td>Bag size</td><td>20 kg</td><td>100 kg</td></tr>
-<tr><td>Bags carried</td><td>1</td><td>5</td></tr></tbody></table></div><ul><li>The first jam comes at around 150 kg. The machine rings: hold <kbd>E</kbd> in front of it to get it going again.</li><li>The <strong>sales rail</strong> (900 credits) sells a bag every 8 seconds, all by itself.</li></ul><h3>Duct, 1,200 credits</h3><p>A clear pipe links the tide to the shredder. Its mouth follows the paper down, in the northwest corner of the atrium: hold <kbd>E</kbd> in front of it to send your load to the hopper without climbing back up, from 6 kg/s at the start to 28 kg/s at most. The hopper still has its limit; jams, bags and sales are still handled on level 3.</p>
+<tr><td>Bags carried</td><td>1</td><td>5</td></tr></tbody></table></div><ul><li>The first jam comes at around 150 kg. The machine rings: hold <kbd>E</kbd> in front of it to get it going again.</li></ul><h3>Duct, 900 credits</h3><p>A clear pipe links the tide to the shredder. Its mouth follows the paper down, in the northwest corner of the atrium: hold <kbd>E</kbd> in front of it to send your load to the hopper without climbing back up, from 6 kg/s at the start to 28 kg/s at most. The hopper still has its limit; jams, bags and sales are still handled on level 3.</p>
 </section>
 
 <section id="robots">
-<h2>Robots</h2>
-<h3>Digger, 300 credits</h3><p>It roams the tide, shreds it on the spot (0.8 to 3.4 kg/s) and leaves bags marked with a flag, for you to carry to the chute. At three bags, it stops and waits for you. <kbd>E</kbd> turns it off or back on.</p><button class="shot" type="button"><img src="../images/creuseur-pres-960.webp" width="1920" height="1080" loading="lazy" alt="The digger at work on the tide"></button><h3>Porter, 200 credits</h3><p>It carries bags from the shredder to the chute, one per trip: 40 seconds at the start, 12 at best. Cheaper than the rail, but slower.</p>
+<h2>Digger and claw</h2>
+<h3>Digger, 350 credits</h3><p>It roams the tide, shreds it on the spot (0.8 to 3.4 kg/s) and leaves bags marked with a flag, for you to carry to the chute. At three bags, it stops and waits for you. <kbd>E</kbd> turns it off or back on.</p><button class="shot" type="button"><img src="../images/creuseur-pres-960.webp" width="1920" height="1080" loading="lazy" alt="The digger at work on the tide"></button><h3>Claw, 1,000 credits</h3><p>Hanging from the ceiling, it lifts the digger's bags to the chute and sells them, one per trip: 60 seconds at the start, 25 at best. Once fully upgraded, “Double duty” (350 credits) makes it take the shredder's bags too.</p><button class="shot" type="button"><img src="../images/pince-960.webp" width="1920" height="1080" loading="lazy" alt="The claw lifting a bag above the tide"></button>
 </section>
 
 <section id="technicien">
 <h2>Luck and bargaining</h2>
-<p>On the “Character” page of the kiosk. With two players, these skills are shared.</p><ul><li><strong>Valuable papers</strong>: you find them while picking up. Each one goes along with your load, turns a bag gold and earns 12 extra credits.</li><li><strong>Luck</strong>: one valuable paper about every 100 kg at the start, every 28 kg at most.</li><li><strong>Bargaining</strong>: each kilo sells for up to 50% more.</li></ul>
+<p>In the “Character” section of the kiosk. With two players, these skills are shared.</p><ul><li><strong>Valuable papers</strong>: you find them while picking up. Each one goes along with your load, turns a bag gold and earns 12 extra credits.</li><li><strong>Luck</strong>: one valuable paper about every 100 kg at the start, every 28 kg at best. Twice as often with bare hands, once you have Searching.</li><li><strong>Bargaining</strong>: each kilo sells for up to 50% more.</li></ul>
 </section>
 
 <section id="immeuble">
